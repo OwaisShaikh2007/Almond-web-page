@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Almond Tree - Plant QR</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f8f6f1;
+      --card: #ffffff;
+      --text: #2c2c2c;
+      --text-muted: #5a5a5a;
+      --accent: #8b6914;
+      --accent-light: #c9a227;
+      --border: #e8e4dc;
+      --shadow: 0 4px 20px rgba(0,0,0,0.06);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Source Sans 3', -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+      padding: 1.5rem;
+    }
+
+    .container {
+      max-width: 560px;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 1.75rem;
+    }
+
+    h1 {
+      font-family: 'DM Serif Display', Georgia, serif;
+      font-size: clamp(1.75rem, 5vw, 2.25rem);
+      color: var(--accent);
+      font-weight: 400;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 12px;
+      padding: 1.5rem 1.75rem;
+      margin-bottom: 1rem;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+    }
+
+    .card h2 {
+      font-family: 'DM Serif Display', Georgia, serif;
+      font-size: 1rem;
+      font-weight: 400;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 0.5rem;
+    }
+
+    .card p, .card ul {
+      color: var(--text);
+      font-size: 1rem;
+    }
+
+    .card ul {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    .card ul li {
+      position: relative;
+      padding-left: 1.25rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .card ul li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      color: var(--accent-light);
+      font-weight: 700;
+    }
+
+    .scientific {
+      font-style: italic;
+      color: var(--text-muted);
+    }
+
+    .location-badge {
+      display: inline-block;
+      background: rgba(139, 105, 20, 0.12);
+      color: var(--accent);
+      padding: 0.35rem 0.75rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .more-info {
+      text-align: center;
+      padding: 1rem 0;
+    }
+
+    .more-info a {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      padding: 0.65rem 1.5rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: background 0.2s;
+    }
+
+    .more-info a:hover {
+      background: var(--accent-light);
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 1.5rem;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Almond Tree</h1>
+    </header>
+
+    <section class="card">
+      <h2>Common Name</h2>
+      <p>Almond Tree</p>
+    </section>
+
+    <section class="card">
+      <h2>Scientific Name</h2>
+      <p class="scientific">Prunus dulcis</p>
+    </section>
+
+    <section class="card">
+      <h2>Family</h2>
+      <p>Rosaceae</p>
+    </section>
+
+    <section class="card">
+      <h2>Description</h2>
+      <p>The almond tree produces edible seeds called almonds. It grows well in warm climates and is cultivated for its nutritious nuts.</p>
+    </section>
+
+    <section class="card">
+      <h2>Uses / Benefits</h2>
+      <ul>
+        <li>High in protein and healthy fats</li>
+        <li>Supports heart health</li>
+        <li>Improves brain function</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Location</h2>
+      <p><span class="location-badge">COLLEGE CAMPUS</span></p>
+    </section>
+
+    <section class="more-info">
+      <a href="https://owaisshaikh2007.github.io/plant-qr-website" target="_blank" rel="noopener">More Information</a>
+    </section>
+
+    <footer>
+      Plant QR System
+    </footer>
+  </div>
+</body>
+</html>
